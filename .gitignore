@@ -1,0 +1,5 @@
+BRIEF.md
+out/
+*.log
+.chrome-profile/
+browser-temp/
